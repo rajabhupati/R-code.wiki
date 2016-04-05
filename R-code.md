@@ -1,4 +1,3 @@
-Welcome to the R-code wiki!
 positive = scan('positive-words.txt',what='character', comment.char=';')
 negative = scan('negative-words.txt',what='character', comment.char=';')
 
